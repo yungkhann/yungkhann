@@ -10,6 +10,19 @@
 
 Hi, I'm Ualikhan, a software engineer studying at Nazarbayev University.
 
+### now
+
+- software engineer at **AREMCA**, turning Soviet-era geological archives into searchable English data
+- building sign-language learning tools at **HRI Labs**, Nazarbayev University
+- vice chair of the **ACM NU** student chapter, after leading its dev team: 6 event sites, 4,000+ registrations
+
+### recognition
+
+- co-author of a granted patent for an aid-distribution algorithm (Úles)
+- Tauelsizdik Urpaktary presidential grant, 3M ₸
+- winner, Nuris × UNICEF Startups Hackathon 2023
+- 2nd place, Tolyq Adam republican entrepreneurship competition (1,800 participants)
+
 ### projects
 
 - **[gallaxy](https://github.com/yungkhann/gallaxy)**: a zoomable map of 6,938 paintings, arranged by visual similarity
@@ -56,4 +69,3 @@ Hi, I'm Ualikhan, a software engineer studying at Nazarbayev University.
 [ualikhanyertayev@gmail.com](mailto:ualikhanyertayev@gmail.com)<br>
 [linkedin](https://www.linkedin.com/in/ualikhan-yertayev-a3b194218/)<br>
 [github](https://github.com/yungkhann)
-
