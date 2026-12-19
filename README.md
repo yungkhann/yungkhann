@@ -57,6 +57,3 @@ Hi, I'm Ualikhan, a software engineer studying at Nazarbayev University.
 [linkedin](https://www.linkedin.com/in/ualikhan-yertayev-a3b194218/)<br>
 [github](https://github.com/yungkhann)
 
-<sub>The animation is a small Python program. <a href="./developer-terminal">Run it in your own terminal</a>.</sub>
-
-</samp>
